@@ -1,0 +1,122 @@
+rules_version = '2';
+
+// =====================================================================
+//  GROW WITH ORGANIC — PRODUCTION FIRESTORE SECURITY RULES
+// =====================================================================
+//  Paste this file into:
+//   Firebase Console -> Firestore Database -> Rules -> Publish
+//
+//  One-time Admin setup:
+//   1. Firebase Console -> Authentication -> Sign-in method:
+//        - Enable "Anonymous" (for private customer order tracking)
+//        - Enable "Email/Password" (for Owner Admin login)
+//   2. Authentication -> Users -> Add user (your email + strong password)
+//      Copy that user's UID.
+//   3. Firestore Database -> Start collection "admins"
+//      Document ID = <your copied UID>
+//      Field: role = "owner" (string)
+// =====================================================================
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn()
+        && request.auth.token.firebase.sign_in_provider == 'password'
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    function isValidOrderCreate() {
+      let d = request.resource.data;
+      return isSignedIn()
+        && d.ownerUid == request.auth.uid
+        && d.id is string && d.id.size() >= 6 && d.id.size() <= 40
+        && d.customerName is string && d.customerName.size() >= 1 && d.customerName.size() <= 100
+        && d.customerPhone is string && d.customerPhone.matches('^[0-9]{10}$')
+        && d.address is string && d.address.size() >= 4 && d.address.size() <= 400
+        && d.area is string && d.area.size() >= 3 && d.area.size() <= 120
+        && d.items is list && d.items.size() >= 1 && d.items.size() <= 100
+        && d.itemTotal is number && d.itemTotal > 0 && d.itemTotal < 200000
+        && d.grandTotal is number && d.grandTotal > 0 && d.grandTotal < 200000
+        && d.prepaidOnly == true
+        && d.paymentRef is string && d.paymentRef.size() >= 6 && d.paymentRef.size() <= 32
+        && (d.status == 'Payment Verification Pending' || d.status == 'Paid (Demo Prepaid)');
+    }
+
+    // Admin allowlist — users can check only their own admin flag; never writable from client
+    match /admins/{uid} {
+      allow get: if isSignedIn() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    // Public catalog: one doc per vegetable (no 1 MB single-doc limit!)
+    match /products/{productId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Public live offers: one doc per offer
+    match /offers/{offerId} {
+      allow read: if true;
+      allow create, update, delete: if isAdmin();
+    }
+
+    // Orders: strictly private!
+    //  - Customer can create their own order and read ONLY their own orders (ownerUid match)
+    //  - Admin can read/list all orders, update status, or delete
+    match /orders/{orderId} {
+      allow create: if isValidOrderCreate();
+      allow get: if isAdmin() || (isSignedIn() && resource.data.ownerUid == request.auth.uid);
+      allow list: if isAdmin() || (isSignedIn() && resource.data.ownerUid == request.auth.uid);
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status', 'updatedAt']);
+      allow delete: if isAdmin();
+    }
+
+    // Public-by-link Live Order Tracking mirror (ZERO PII — no name, phone, address, or UTR!)
+    //  - Anyone with the exact order ID link (?track=GWO-...) can watch live status & rider GPS (`get`)
+    //  - Nobody can list/browse tracking docs (`allow list: if false`)
+    //  - Created once with the order (initial status only); only Admin can update status or GPS location
+    match /tracking/{orderId} {
+      allow get: if true;
+      allow list: if false;
+      allow create: if isAdmin() || (
+        isSignedIn()
+        && request.resource.data.keys().hasOnly(['orderId', 'status', 'area', 'slotLabel', 'itemCount', 'riderLocation', 'updatedAt'])
+        && request.resource.data.orderId == orderId
+        && (request.resource.data.status == 'Payment Verification Pending' || request.resource.data.status == 'Paid (Demo Prepaid)')
+      );
+      allow update, delete: if isAdmin();
+    }
+
+    // First-order coupon guard: doc ID is SHA-256 hash of normalized phone (ZERO PII exposed!)
+    //  - Anyone signed in can check a single hash (`get`), NEVER list all hashes
+    //  - Can create once; cannot overwrite or delete
+    match /usedFirstPhones/{phoneHash} {
+      allow get: if isSignedIn() && phoneHash.matches('^[a-f0-9]{64}$');
+      allow list: if false;
+      allow create: if isSignedIn()
+        && phoneHash.matches('^[a-f0-9]{64}$')
+        && !exists(/databases/$(database)/documents/usedFirstPhones/$(phoneHash));
+      allow update, delete: if false;
+    }
+
+    // Reviews & Vegetable Wishes: public submit, admin-only read/manage
+    match /feedback/{feedbackId} {
+      allow create: if isSignedIn()
+        && request.resource.data.rating is number
+        && request.resource.data.rating >= 1
+        && request.resource.data.rating <= 5;
+      allow read, list, update, delete: if isAdmin();
+    }
+
+    // Deny everything else by default
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

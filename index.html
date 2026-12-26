@@ -1,0 +1,1430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grow With Organic — Fresh Vegetable Shop &amp; Delivery in 522329 (Pittalavanipalem)</title>
+  <link rel="icon" type="image/jpeg" href="assets/splash-logo-v2.jpg" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="assets/splash-logo-v2.jpg" />
+  <meta name="theme-color" content="#0C831F" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Grow Organic" />
+  <meta name="description" content="Best fresh organic vegetable shop in PIN 522329 — Pittalavanipalem, Khajipalem, Manthenavaripalem, Peddapalle &amp; Siripudi. Order farm-fresh vegetables &amp; leafy greens online with fast 35-min delivery and UPI prepaid checkout." />
+  <meta name="keywords" content="vegetable shop near 522329, organic vegetables 522329, vegetable delivery Pittalavanipalem, fresh vegetables Khajipalem, Manthenavaripalem vegetables, Peddapalle vegetable shop, Siripudi vegetables, Grow With Organic, online vegetable booking Andhra Pradesh" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Grow With Organic — Meka Rambabu" />
+  <meta name="geo.region" content="IN-AP" />
+  <meta name="geo.placename" content="Pittalavanipalem, Andhra Pradesh 522329" />
+  <meta name="geo.position" content="15.980139;80.631917" />
+  <meta name="ICBM" content="15.980139, 80.631917" />
+
+  <!-- Open Graph / WhatsApp / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Grow With Organic — Vegetable Shop &amp; Fast Delivery (522329)" />
+  <meta property="og:description" content="Order 55+ farm-fresh organic vegetables across PIN 522329 (Pittalavanipalem, Khajipalem, Manthenavaripalem, Peddapalle &amp; Siripudi). 35-min doorstep delivery &amp; prepaid UPI." />
+  <meta property="og:image" content="assets/splash-logo-v2.jpg" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:site_name" content="Grow With Organic" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Grow With Organic — Organic Vegetable Shop (522329)" />
+  <meta name="twitter:description" content="Fresh chemical-free vegetables delivered across Pittalavanipalem &amp; nearby 522329 villages." />
+
+  <!-- Local Business Structured Data (Helps Google Search & Maps show your shop for "near 522329" queries) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GroceryStore",
+    "name": "Grow With Organic",
+    "description": "100% farm-fresh organic vegetable shop delivering across PIN 522329 (Pittalavanipalem, Khajipalem, Manthenavaripalem, Peddapalle & Siripudi) in Andhra Pradesh.",
+    "founder": {
+      "@type": "Person",
+      "name": "Meka Rambabu"
+    },
+    "telephone": "+917396413186",
+    "email": "sivakumarmeka7@gmail.com",
+    "priceRange": "₹",
+    "currenciesAccepted": "INR",
+    "paymentAccepted": "UPI, GPay, PhonePe, Paytm, BHIM",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Pittalavanipalem Main Center",
+      "addressLocality": "Pittalavanipalem",
+      "addressRegion": "Andhra Pradesh",
+      "postalCode": "522329",
+      "addressCountry": "IN"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 15.980139,
+      "longitude": 80.631917
+    },
+    "hasMap": "https://www.google.com/maps?q=15.980139,80.631917",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "06:00",
+        "closes": "20:30"
+      }
+    ],
+    "areaServed": [
+      { "@type": "Place", "name": "Pittalavanipalem, 522329" },
+      { "@type": "Place", "name": "Khajipalem, 522329" },
+      { "@type": "Place", "name": "Manthenavaripalem, 522329" },
+      { "@type": "Place", "name": "Peddapalle, 522329" },
+      { "@type": "Place", "name": "Siripudi, 522329" }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ========== MYNTRA-STYLE OPENING SPLASH ANIMATION ========== -->
+  <div class="gwo-splash" id="gwo-splash" role="presentation" aria-label="Grow With Organic loading animation">
+    <div class="splash-glow"></div>
+    <div class="splash-ring splash-ring-1"></div>
+    <div class="splash-ring splash-ring-2"></div>
+    <div class="splash-center">
+      <div class="splash-logo-frame">
+        <img src="assets/splash-logo-v2.jpg" alt="Grow With Organic" class="splash-logo-img" />
+        <div class="splash-sheen"></div>
+      </div>
+      <div class="splash-tagline">Healthy Food · Happy Life</div>
+      <div class="splash-city">522329 · Farm-Fresh Delivery</div>
+      <div class="splash-loader"><div class="splash-loader-bar"></div></div>
+    </div>
+  </div>
+
+  <!-- ========== TOP ANNOUNCEMENT STRIP ========== -->
+  <div class="top-strip">
+    <div class="container top-strip-inner">
+      <span><strong class="strip-dot">●</strong> 100% Prepaid Orders Only — <u>No Cash on Delivery</u></span>
+      <span class="strip-sep">•</span>
+      <span id="strip-harvest-note">Harvested fresh every morning at 5:00 AM</span>
+      <span class="strip-sep strip-hide-sm">•</span>
+      <span class="strip-hide-sm" id="strip-free-delivery">Free delivery on orders ₹299+</span>
+    </div>
+  </div>
+
+  <!-- ========== STICKY BLINKIT-STYLE HEADER ========== -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <!-- Brand -->
+      <a href="#top" class="brand" id="brand-home">
+        <div class="brand-logo" aria-hidden="true">
+          <img src="assets/splash-logo-v2.jpg" alt="Grow With Organic" class="brand-logo-img" />
+        </div>
+        <div class="brand-text">
+          <span class="brand-name" id="header-store-name">Grow With Organic</span>
+          <span class="brand-sub">Farm-Fresh Delivery</span>
+        </div>
+      </a>
+
+      <!-- Delivery Location Button -->
+      <button class="location-btn" id="location-btn" type="button" aria-label="Choose delivery location">
+        <span class="location-eta" id="header-eta">Delivery in 35 mins</span>
+        <span class="location-area">
+          <span id="header-area-text">522329 - Pittalavanipalem</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg>
+        </span>
+      </button>
+
+      <!-- Search Bar (Blinkit-style top search mode) -->
+      <div class="search-wrap" id="search-wrap">
+        <button type="button" class="search-back hidden" id="search-back" aria-label="Back to home">←</button>
+        <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input
+          type="search"
+          id="search-input"
+          class="search-input"
+          placeholder='Search "tomato"'
+          autocomplete="off"
+        />
+        <button type="button" class="search-clear hidden" id="search-clear" aria-label="Clear search">✕</button>
+      </div>
+
+      <!-- Header Actions -->
+      <div class="header-actions">
+        <button type="button" class="nav-btn" id="orders-btn" aria-label="My Orders">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></svg>
+          <span class="nav-btn-label">Orders</span>
+          <span class="mini-badge hidden" id="orders-count-badge">0</span>
+        </button>
+
+        <button type="button" class="nav-btn hidden" id="admin-btn" aria-label="Manage Store">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.77 1.02 1.42 1.09H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1Z"/></svg>
+          <span class="nav-btn-label">Admin</span>
+        </button>
+
+        <button type="button" class="nav-btn auth-btn" id="auth-btn" aria-label="Login or Account">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+          <span class="nav-btn-label" id="auth-btn-label">Login</span>
+        </button>
+
+        <button type="button" class="cart-header-btn clean-cart-pill" id="cart-header-btn" aria-label="Open Cart">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-pill-count" id="cart-pill-count">0</span>
+          <span class="cart-pill-total" id="cart-pill-total">₹0</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Clean Minimal Navigation Bar (Home · Shop · Categories · Locations · Contact) -->
+    <nav class="sub-nav" id="sub-nav" aria-label="Primary navigation">
+      <div class="container sub-nav-inner">
+        <button type="button" class="sub-nav-link active" data-subnav="home">Home</button>
+        <button type="button" class="sub-nav-link" data-subnav="shop">Shop</button>
+        <button type="button" class="sub-nav-link" data-subnav="categories">Categories</button>
+        <button type="button" class="sub-nav-link" data-subnav="locations">Locations</button>
+        <button type="button" class="sub-nav-link" data-subnav="contact">Contact</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ========== BLINKIT-STYLE POPULAR SEARCH CHIPS (Visible in Search Mode) ========== -->
+    <section class="container search-suggest-bar hidden" id="search-suggest-bar">
+      <span class="suggest-label">Popular Searches:</span>
+      <div class="suggest-chips" id="suggest-chips">
+        <button type="button" class="chip" data-search-term="tomato">🍅 Tomato</button>
+        <button type="button" class="chip" data-search-term="broccoli">🥦 Broccoli</button>
+        <button type="button" class="chip" data-search-term="carrot">🥕 Carrot</button>
+        <button type="button" class="chip" data-search-term="mushroom">🍄 Mushroom</button>
+        <button type="button" class="chip" data-search-term="gongura">🌿 Gongura</button>
+        <button type="button" class="chip" data-search-term="potato">🥔 Potato</button>
+        <button type="button" class="chip" data-search-term="onion">🧅 Onion</button>
+        <button type="button" class="chip" data-search-term="combo">🧺 Combos</button>
+      </div>
+    </section>
+
+    <!-- ========== HERO AUTO-SLIDING CAROUSEL ========== -->
+    <section class="container hero-section">
+      <div class="hero-card hero-carousel" id="hero-carousel">
+        <div class="hero-slides-layer" id="hero-slides-layer"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="hero-pill organic-pill" id="hero-slide-badge">🌿 Farm-Fresh Organic</span>
+            <span class="hero-pill prepaid-pill">🔒 Prepaid Only · No COD</span>
+          </div>
+          <h1 class="hero-title" id="hero-slide-title">Fresh organic veggies,<br />picked today &amp; delivered fast.</h1>
+          <p class="hero-subtitle" id="hero-slide-subtitle">
+            Direct from chemical-free farms to homes across <strong>522329 (Pittalavanipalem &amp; nearby)</strong>. Simple <strong>+1 / −1</strong> cart controls and instant prepaid UPI booking.
+          </p>
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary btn-lg" id="shop-now-btn">Shop Fresh Veggies</button>
+            <button type="button" class="btn btn-soft btn-lg" id="explore-combos-btn">View Value Combos</button>
+          </div>
+          <div class="hero-trust-row">
+            <div class="trust-item"><span>✅</span> Zero Pesticides</div>
+            <div class="trust-item"><span>📍</span> 522329 Areas Only</div>
+            <div class="trust-item"><span>💳</span> 100% Prepaid Safe</div>
+            <div class="trust-item"><span>🎓</span> Direct Local Store</div>
+          </div>
+        </div>
+        <!-- Carousel Prev / Next & Dots -->
+        <button type="button" class="hero-arrow hero-prev" id="hero-prev-btn" aria-label="Previous photo">‹</button>
+        <button type="button" class="hero-arrow hero-next" id="hero-next-btn" aria-label="Next photo">›</button>
+        <div class="hero-dots" id="hero-dots" role="tablist" aria-label="Hero slideshow"></div>
+      </div>
+
+      <!-- Live Owner-Published Offers Strip (hidden automatically if no active offers) -->
+      <div class="live-offers-wrap hidden" id="live-offers-wrap">
+        <div class="live-offers-head">
+          <span class="live-offers-pill">🎉 LIVE OFFERS</span>
+          <span class="live-offers-hint">Tap an offer with a code to apply discount in your cart</span>
+        </div>
+        <div class="live-offers-grid" id="live-offers-grid"></div>
+      </div>
+
+      <!-- 3 Mini Promo Strip Cards -->
+      <div class="promo-grid">
+        <button type="button" class="promo-card promo-green" data-promo-filter="combos">
+          <div>
+            <span class="promo-tag">SAVE UP TO 25%</span>
+            <h3>Weekly &amp; Student Combos</h3>
+            <p>Pre-packed organic essentials</p>
+          </div>
+          <span class="promo-emoji">🧺</span>
+        </button>
+        <button type="button" class="promo-card promo-amber" data-promo-filter="leafy">
+          <div>
+            <span class="promo-tag">PICKED AT 5 AM</span>
+            <h3>Crisp Leafy Greens</h3>
+            <p>Palak, coriander, mint &amp; methi</p>
+          </div>
+          <span class="promo-emoji">🌿</span>
+        </button>
+        <button type="button" class="promo-card promo-blue" id="promo-coupon-btn">
+          <div>
+            <span class="promo-tag" id="promo-coupon-tag">FIRST ORDER PERK</span>
+            <h3 id="promo-coupon-title">Use Code: FIRST50</h3>
+            <p id="promo-coupon-sub">Flat ₹50 off on ₹249+ (1st order only)</p>
+          </div>
+          <span class="promo-emoji">🎁</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ========== CATEGORY STRIP ========== -->
+    <section class="category-bar-wrap" id="catalog-start">
+      <div class="container">
+        <div class="category-strip" id="category-strip" role="tablist" aria-label="Vegetable categories"></div>
+      </div>
+    </section>
+
+    <!-- ========== FILTER & SORT BAR ========== -->
+    <section class="container toolbar-section">
+      <div class="toolbar-left">
+        <h2 class="section-title" id="section-title">All Organic Vegetables</h2>
+        <span class="item-count-pill" id="item-count-pill">24 items</span>
+      </div>
+      <div class="toolbar-right">
+        <div class="quick-chips" id="quick-chips">
+          <button type="button" class="chip active" data-quick="all">All</button>
+          <button type="button" class="chip" data-quick="bestseller">Best Sellers</button>
+          <button type="button" class="chip" data-quick="under50">Under ₹50</button>
+          <button type="button" class="chip" data-quick="discount">Big Savings</button>
+        </div>
+        <select id="sort-select" class="sort-select" aria-label="Sort vegetables">
+          <option value="featured">Sort: Featured</option>
+          <option value="price_asc">Price: Low to High</option>
+          <option value="price_desc">Price: High to Low</option>
+          <option value="discount_desc">Discount: High to Low</option>
+          <option value="name_asc">Name: A to Z</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- ========== FEATURED COMBOS ROW (Shown on All view) ========== -->
+    <section class="container featured-section" id="featured-section">
+      <div class="featured-header">
+        <div>
+          <span class="mini-eyebrow">CURATED FOR YOU</span>
+          <h3 class="featured-title">Popular Organic Baskets</h3>
+        </div>
+        <button type="button" class="text-link-btn" id="see-all-combos-btn">See all combos →</button>
+      </div>
+      <div class="featured-grid" id="featured-grid"></div>
+    </section>
+
+    <!-- ========== MAIN PRODUCT GRID ========== -->
+    <section class="container products-section">
+      <div class="product-grid" id="product-grid"></div>
+      <div class="empty-state hidden" id="empty-state">
+        <div class="empty-emoji">🥕</div>
+        <h3>No organic vegetables found</h3>
+        <p>Try clearing your search or switching to another category.</p>
+        <button type="button" class="btn btn-primary" id="reset-filters-btn">Show All Vegetables</button>
+      </div>
+    </section>
+
+    <!-- ========== WHY PREPAID & ORGANIC INFO SECTION ========== -->
+    <section class="container info-section">
+      <div class="info-card">
+        <div class="info-grid">
+          <div class="info-item">
+            <span class="info-icon">🌱</span>
+            <h4>100% Chemical-Free</h4>
+            <p>Every batch comes from trusted local organic farmers — zero synthetic sprays or wax coatings.</p>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🔒</span>
+            <h4>Why Prepaid Only?</h4>
+            <p>No Cash on Delivery reduces waste of fresh perishables and helps us offer fair farm-direct prices.</p>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📲</span>
+            <h4>WhatsApp Order Support</h4>
+            <p>Every confirmed booking generates a neat summary you can send straight to our store WhatsApp.</p>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🥬</span>
+            <h4>Request Your Veggies</h4>
+            <p>Missing a vegetable you love? Drop it in the <strong>Wish Box</strong> after checkout and our owner will add it!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========== SLEEK DARK 4-COLUMN FOOTER ========== -->
+  <footer class="site-footer dark-pro-footer">
+    <div class="container">
+      <div class="df-grid">
+        <!-- Column 1: Brand Card -->
+        <div class="df-brand-col">
+          <div class="df-logo-box">
+            <img src="assets/splash-logo-v2.jpg" alt="Grow With Organic" />
+          </div>
+          <h4 class="df-brand-title" id="footer-store-name">Grow With Organic</h4>
+          <p class="df-muted">Fresh From Farm to Your Home.</p>
+          <div class="df-pin-row">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            <span>Pittalavanipalem, Andhra Pradesh – 522329</span>
+          </div>
+        </div>
+
+        <!-- Column 2: Founder & Delivery / Store Location -->
+        <div class="df-info-col">
+          <h4 class="df-brand-title">Grow With Organic</h4>
+          <p class="df-muted" style="margin-bottom:10px;">Fresh. Organic. Reliable.</p>
+          <div class="df-founder">Founder · <strong>Meka Rambabu</strong></div>
+
+          <div class="df-loc-block">
+            <span class="df-loc-pin">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            <div>
+              <strong>Grow With Organic — Main Center</strong>
+              <p>Pittalavanipalem Main Center,<br />Andhra Pradesh – 522329.</p>
+              <a href="https://www.google.com/maps?q=15.980139,80.631917" target="_blank" rel="noopener" id="footer-map-link" class="df-link" style="color:#B8F26A;font-size:12px;margin-top:4px;">📍 View on Google Maps →</a>
+            </div>
+          </div>
+
+          <div class="df-loc-block">
+            <span class="df-loc-pin">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+            </span>
+            <div>
+              <strong>522329 Delivery Villages</strong>
+              <p>Khajipalem, Manthenavaripalem,<br />Peddapalle &amp; Siripudi.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 3: Quick Links -->
+        <div class="df-links-col">
+          <div class="df-col-heading">QUICK LINKS</div>
+          <ul class="df-link-list">
+            <li><a href="#top" class="df-link">🏠 Home</a></li>
+            <li><button type="button" class="df-link" data-footer-cat="all">🛍️ Shop Vegetables</button></li>
+            <li><button type="button" class="df-link" data-footer-cat="daily">🍅 Daily Veggies</button></li>
+            <li><button type="button" class="df-link" data-footer-cat="leafy">🌿 Leafy Greens</button></li>
+            <li><button type="button" class="df-link" data-footer-cat="roots">🥕 Roots &amp; Bulbs</button></li>
+            <li><button type="button" class="df-link" data-footer-cat="combos">🧺 Value Combos</button></li>
+            <li><button type="button" class="df-link" data-footer-action="cart">🛒 Your Cart</button></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Account Access + Customer Support -->
+        <div class="df-support-col">
+          <div class="df-col-heading">QUICK ACCESS</div>
+          <ul class="df-link-list" style="margin-bottom:20px;">
+            <li><button type="button" class="df-link" data-footer-action="login">👤 Customer Login</button></li>
+            <li><button type="button" class="df-link" data-footer-action="orders">📦 My Orders</button></li>
+            <li><button type="button" class="df-link" id="install-app-btn">📲 Install Web App</button></li>
+          </ul>
+
+          <div class="df-col-heading">CUSTOMER SUPPORT</div>
+          <ul class="df-link-list">
+            <li><a href="tel:7396413186" class="df-link df-support-item"><span>📞</span> 7396413186</a></li>
+            <li><a href="mailto:sivakumarmeka7@gmail.com" class="df-link df-support-item"><span>✉️</span> sivakumarmeka7@gmail.com</a></li>
+            <li><a href="https://wa.me/917396413186" target="_blank" rel="noopener" class="df-link df-support-item df-wa-link"><span>💬</span> WhatsApp Support</a></li>
+          </ul>
+          <div id="footer-contact" hidden></div>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright Bar -->
+      <div class="df-bottom-bar">
+        <div class="df-copy">© 2026 Grow With Organic. All rights reserved.</div>
+        <div class="df-bottom-links">
+          <button type="button" class="df-bottom-link" data-footer-action="areas">Delivery Areas</button>
+          <span>·</span>
+          <button type="button" class="df-bottom-link" data-footer-policy="returns">Returns &amp; Refunds</button>
+          <span>·</span>
+          <button type="button" class="df-bottom-link" data-footer-policy="privacy">Privacy</button>
+          <span>·</span>
+          <button type="button" class="df-bottom-link" data-footer-action="contact">Customer Support</button>
+        </div>
+        <button type="button" class="df-dev-pill" data-footer-policy="developer">
+          <span>&gt;_</span> Developer
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== STICKY BOTTOM CART BAR (BLINKIT STYLE) ========== -->
+  <div class="sticky-cart-bar hidden" id="sticky-cart-bar" role="region" aria-label="Cart summary">
+    <div class="sticky-cart-inner" id="sticky-cart-trigger">
+      <div class="sticky-cart-left">
+        <div class="sticky-cart-icon">🛍️</div>
+        <div>
+          <div class="sticky-cart-count" id="sticky-cart-count">1 item</div>
+          <div class="sticky-cart-price">
+            <strong id="sticky-cart-total">₹0</strong>
+            <span class="sticky-cart-save" id="sticky-cart-save"></span>
+          </div>
+        </div>
+      </div>
+      <div class="sticky-cart-right">
+        <span class="sticky-prepaid-tag">Prepaid Only</span>
+        <span class="sticky-view-btn">View Cart →</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SLIDE-OVER CART DRAWER ========== -->
+  <div class="backdrop hidden" id="cart-backdrop"></div>
+  <aside class="cart-drawer hidden" id="cart-drawer" aria-label="Shopping cart">
+    <div class="drawer-header">
+      <div>
+        <h2>My Organic Cart</h2>
+        <p id="drawer-subtitle">Delivery in 35 mins · Prepaid Only</p>
+      </div>
+      <button type="button" class="icon-close-btn" id="close-cart-btn" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="drawer-body" id="drawer-body">
+      <!-- Free delivery progress -->
+      <div class="free-delivery-box" id="free-delivery-box">
+        <div class="fd-text" id="fd-text">Add ₹299 more for FREE delivery!</div>
+        <div class="fd-track"><div class="fd-fill" id="fd-fill"></div></div>
+      </div>
+
+      <!-- Empty cart view -->
+      <div class="empty-cart hidden" id="empty-cart">
+        <div class="empty-emoji">🧺</div>
+        <h3>Your cart is empty</h3>
+        <p>Add fresh organic vegetables with the <strong>ADD</strong> button to start booking.</p>
+        <button type="button" class="btn btn-primary" id="empty-cart-shop-btn">Browse Vegetables</button>
+      </div>
+
+      <!-- Cart items list -->
+      <div class="cart-items-wrap" id="cart-items-wrap">
+        <div class="cart-items-head">
+          <span id="cart-items-label">Items</span>
+          <button type="button" class="clear-cart-btn" id="clear-cart-btn">Clear all</button>
+        </div>
+        <div class="cart-items-list" id="cart-items-list"></div>
+      </div>
+
+      <!-- Coupons -->
+      <div class="coupon-box" id="coupon-box">
+        <div class="coupon-input-row">
+          <input type="text" id="coupon-input" placeholder="Enter coupon (e.g. FIRST50)" />
+          <button type="button" class="btn btn-outline-sm" id="apply-coupon-btn">Apply</button>
+        </div>
+        <div class="applied-coupon hidden" id="applied-coupon">
+          <span id="applied-coupon-text"></span>
+          <button type="button" id="remove-coupon-btn">Remove</button>
+        </div>
+        <div class="coupon-suggestions" id="coupon-suggestions"></div>
+      </div>
+
+      <!-- Bill Details -->
+      <div class="bill-box" id="bill-box">
+        <h4>Bill Details</h4>
+        <div class="bill-row"><span>Item total</span><span id="bill-item-total">₹0</span></div>
+        <div class="bill-row saving-row hidden" id="bill-mrp-row"><span>Product discount</span><span id="bill-mrp-save">-₹0</span></div>
+        <div class="bill-row saving-row hidden" id="bill-coupon-row"><span>Coupon discount</span><span id="bill-coupon-save">-₹0</span></div>
+        <div class="bill-row"><span>Delivery charge</span><span id="bill-delivery">₹29</span></div>
+        <div class="bill-row"><span>Eco packing &amp; handling</span><span id="bill-handling">₹5</span></div>
+        <div class="bill-divider"></div>
+        <div class="bill-row bill-grand"><span>Grand Total</span><span id="bill-grand-total">₹0</span></div>
+        <div class="savings-banner hidden" id="bill-savings-banner"></div>
+      </div>
+
+      <!-- Strict Prepaid Policy Box -->
+      <div class="no-cod-banner" id="no-cod-banner">
+        <span class="no-cod-icon">🔒</span>
+        <div>
+          <strong>Prepaid Orders Only · No Cash on Delivery</strong>
+          <p>Pay securely via UPI (GPay / PhonePe / Paytm), Card, or Net Banking at checkout.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-footer" id="drawer-footer">
+      <div class="min-order-warn hidden" id="min-order-warn"></div>
+      <button type="button" class="btn btn-primary btn-block btn-lg checkout-cta" id="proceed-checkout-btn">
+        <span id="checkout-cta-price">₹0</span>
+        <span>Proceed to Prepaid Pay →</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- ========== MODAL SHELLS ========== -->
+  <div class="modal-backdrop hidden" id="modal-backdrop">
+    <!-- 1. Location Modal -->
+    <div class="modal-card modal-sm hidden" id="location-modal" role="dialog" aria-modal="true" aria-labelledby="loc-modal-title">
+      <div class="modal-head">
+        <h3 id="loc-modal-title">Choose 522329 Area</h3>
+        <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="muted-text">We deliver exclusively inside <strong>PIN 522329</strong> (Pittalavanipalem &amp; nearby).</p>
+        <div class="area-list" id="area-list"></div>
+      </div>
+    </div>
+
+    <!-- 2. Product Detail Modal -->
+    <div class="modal-card modal-md hidden" id="product-modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <span class="modal-badge" id="pm-badge">Organic</span>
+        <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body" id="pm-body"></div>
+    </div>
+
+    <!-- 3. Prepaid Checkout Modal -->
+    <div class="modal-card modal-lg hidden" id="checkout-modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <div>
+          <h3 id="checkout-title">Prepaid Checkout</h3>
+          <p class="modal-sub">No Cash on Delivery · Complete payment to confirm booking</p>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body">
+        <!-- Stepper -->
+        <div class="checkout-steps">
+          <div class="c-step active" id="c-step-1"><span>1</span> Delivery</div>
+          <div class="c-line"></div>
+          <div class="c-step" id="c-step-2"><span>2</span> Prepaid Pay</div>
+          <div class="c-line"></div>
+          <div class="c-step" id="c-step-3"><span>3</span> Confirmed</div>
+        </div>
+
+        <!-- STEP 1: Address & Slot -->
+        <form id="checkout-address-form" class="checkout-pane">
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="cust-name">Full Name *</label>
+              <input type="text" id="cust-name" required placeholder="e.g. Ravi Kumar" />
+            </div>
+            <div class="form-field">
+              <label for="cust-phone">Mobile Number *</label>
+              <input type="tel" id="cust-phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" />
+            </div>
+            <div class="form-field form-full">
+              <label for="cust-address">House / Flat No., Street &amp; Landmark *</label>
+              <textarea id="cust-address" rows="2" required placeholder="House No., Street & Landmark, Pittalavanipalem (522329)"></textarea>
+            </div>
+            <div class="form-field form-full">
+              <label for="cust-area">522329 Area *</label>
+              <select id="cust-area" required></select>
+            </div>
+          </div>
+
+          <div class="slot-section">
+            <label class="section-label">Choose Delivery Slot *</label>
+            <div class="slot-grid" id="slot-grid"></div>
+          </div>
+
+          <div class="form-field">
+            <label for="cust-note">Packing Note (Optional)</label>
+            <input type="text" id="cust-note" placeholder="e.g. Send firm tomatoes, ring bell twice" />
+          </div>
+
+          <div class="checkout-pane-footer">
+            <div class="payable-mini">
+              <span>Total Payable (Prepaid)</span>
+              <strong id="step1-total">₹0</strong>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg">Continue to Payment →</button>
+          </div>
+        </form>
+
+        <!-- STEP 2: Prepaid Only Payment -->
+        <div id="checkout-payment-pane" class="checkout-pane hidden">
+          <div class="pay-summary-strip">
+            <div>
+              <span class="pay-summary-label">Amount to Pay (Prepaid)</span>
+              <div class="pay-summary-amount" id="pay-amount-display">₹0</div>
+            </div>
+            <button type="button" class="text-link-btn" id="back-to-address-btn">← Edit Address</button>
+          </div>
+
+          <div class="payment-methods">
+            <label class="pay-method active" data-method="upi">
+              <input type="radio" name="pay-method" value="upi" checked />
+              <div class="pm-info">
+                <strong>UPI Instant Pay (Recommended)</strong>
+                <span>GPay · PhonePe · Paytm · BHIM</span>
+              </div>
+              <span class="pm-tag green">ZERO FEE</span>
+            </label>
+
+            <label class="pay-method" data-method="card">
+              <input type="radio" name="pay-method" value="card" />
+              <div class="pm-info">
+                <strong>Debit / Credit Card</strong>
+                <span>Visa · Mastercard · RuPay (Gateway Ready)</span>
+              </div>
+              <span class="pm-tag">PREPAID</span>
+            </label>
+
+            <label class="pay-method" data-method="netbanking">
+              <input type="radio" name="pay-method" value="netbanking" />
+              <div class="pm-info">
+                <strong>Net Banking</strong>
+                <span>SBI · HDFC · ICICI · Axis &amp; more</span>
+              </div>
+              <span class="pm-tag">PREPAID</span>
+            </label>
+
+            <!-- Disabled COD Option -->
+            <div class="pay-method disabled-cod" aria-disabled="true">
+              <input type="radio" disabled />
+              <div class="pm-info">
+                <strong>Cash on Delivery (COD)</strong>
+                <span>Not available — strictly prepaid orders only</span>
+              </div>
+              <span class="pm-tag red">UNAVAILABLE</span>
+            </div>
+          </div>
+
+            <!-- UPI Panel -->
+          <div class="pay-detail-panel" id="upi-detail-panel">
+            <div class="upi-box">
+              <div class="gateway-notice hidden" id="placeholder-upi-warning" style="background:#FFEBEE;border-color:#F5C2C2;color:#B71C1C;">
+                <strong>Owner Setup Needed:</strong> Please replace <code>upiId</code> in <code>config.js</code> with your <strong>real GPay / PhonePe / Paytm UPI ID</strong> before sharing this app with 522329 customers!
+              </div>
+              <div class="upi-pay-layout">
+                <div class="upi-qr-wrap">
+                  <img id="upi-qr-img" src="" alt="Scan UPI QR to Pay" referrerpolicy="no-referrer" />
+                  <span>Scan with any UPI App</span>
+                </div>
+                <div class="upi-qr-side">
+                  <div class="upi-id-row">
+                    <div>
+                      <span class="small-label">Pay via GPay / PhonePe / Paytm Number</span>
+                      <div class="upi-id-val" id="pay-gpay-number">7396413186</div>
+                      <span class="small-muted" id="pay-upi-payee">Grow With Organic</span>
+                    </div>
+                    <button type="button" class="btn btn-outline-sm" id="copy-phone-btn">Copy Number</button>
+                  </div>
+                  <div class="upi-id-row" style="margin-top:8px;">
+                    <div>
+                      <span class="small-label">Or Pay to UPI ID</span>
+                      <div class="upi-id-val" id="pay-upi-id" style="font-size:14.5px;">sivakumarmeka7@okaxis</div>
+                    </div>
+                    <button type="button" class="btn btn-outline-sm" id="copy-upi-btn">Copy UPI ID</button>
+                  </div>
+                  <div class="upi-actions">
+                    <a href="#" class="btn btn-upi-launch" id="upi-deep-link">📱 Pay via GPay / PhonePe / Paytm</a>
+                    <span class="upi-hint">Opens your UPI app with exact order amount pre-filled.</span>
+                  </div>
+                </div>
+              </div>
+              <div class="form-field utr-field" style="margin-top:10px;">
+                <label for="upi-utr-input">12-Digit UPI Transaction / UTR Number *</label>
+                <input type="text" id="upi-utr-input" maxlength="22" placeholder="Paste UTR after payment (e.g. 435612345678)" />
+                <span class="small-muted" id="utr-helper-text">After paying, copy the 12-digit UTR / Ref ID from your GPay, PhonePe, or Paytm receipt and paste it above. Orders are confirmed after we verify payment in our bank app.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card Panel -->
+          <div class="pay-detail-panel hidden" id="card-detail-panel">
+            <div class="gateway-notice">
+              <strong>Demo Prepaid Card UI</strong> — Connect Razorpay / Cashfree / PhonePe Business keys later in <code>config.js</code> for live card processing.
+            </div>
+            <div class="form-grid">
+              <div class="form-field form-full">
+                <label>Card Number (Demo)</label>
+                <input type="text" id="card-num" placeholder="4532 •••• •••• 1234" maxlength="19" />
+              </div>
+              <div class="form-field">
+                <label>Expiry</label>
+                <input type="text" id="card-exp" placeholder="MM/YY" maxlength="5" />
+              </div>
+              <div class="form-field">
+                <label>CVV</label>
+                <input type="password" id="card-cvv" placeholder="•••" maxlength="4" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Netbanking Panel -->
+          <div class="pay-detail-panel hidden" id="netbanking-detail-panel">
+            <div class="gateway-notice">
+              <strong>Demo Net Banking UI</strong> — Connect Razorpay / Cashfree later for real bank redirects.
+            </div>
+            <div class="bank-grid">
+              <button type="button" class="bank-btn active" data-bank="SBI">SBI</button>
+              <button type="button" class="bank-btn" data-bank="HDFC">HDFC</button>
+              <button type="button" class="bank-btn" data-bank="ICICI">ICICI</button>
+              <button type="button" class="bank-btn" data-bank="Axis">Axis</button>
+              <button type="button" class="bank-btn" data-bank="Kotak">Kotak</button>
+              <button type="button" class="bank-btn" data-bank="Union">Union</button>
+            </div>
+          </div>
+
+          <div class="checkout-pane-footer pay-footer">
+            <button type="button" class="btn btn-soft" id="demo-pay-btn">⚡ Demo Instant Pay</button>
+            <button type="button" class="btn btn-primary btn-lg" id="confirm-paid-btn">I Have Paid · Book Order</button>
+          </div>
+        </div>
+
+        <!-- STEP 3: Order Confirmed -->
+        <div id="checkout-success-pane" class="checkout-pane hidden">
+          <div class="success-wrap">
+            <div class="success-icon">✓</div>
+            <h2>Order Booked Successfully!</h2>
+            <p class="success-sub">Thank you for choosing <strong id="success-store-name">Grow With Organic</strong>.</p>
+            <div class="success-card" id="success-order-summary"></div>
+
+            <!-- Post-Shopping Feedback: 1) Review Box + 2) Vegetable Wish Box -->
+            <form class="feedback-card" id="post-order-feedback-form">
+              <div class="feedback-head">
+                <h4>Share Your Feedback</h4>
+                <span class="feedback-tag">Takes 10 seconds</span>
+              </div>
+
+              <!-- Box 1: Review Purpose -->
+              <div class="feedback-box">
+                <label class="feedback-label">1. Review Your Shopping Experience</label>
+                <div class="star-rating" id="star-rating" role="radiogroup" aria-label="Rate your experience">
+                  <button type="button" class="star-btn active" data-star="1" aria-label="1 star">★</button>
+                  <button type="button" class="star-btn active" data-star="2" aria-label="2 stars">★</button>
+                  <button type="button" class="star-btn active" data-star="3" aria-label="3 stars">★</button>
+                  <button type="button" class="star-btn active" data-star="4" aria-label="4 stars">★</button>
+                  <button type="button" class="star-btn active" data-star="5" aria-label="5 stars">★</button>
+                  <span class="star-text" id="star-text">5 / 5 · Excellent</span>
+                </div>
+                <textarea
+                  id="feedback-review-input"
+                  rows="2"
+                  placeholder="Write your review (app experience, prices, delivery, or freshness)..."
+                ></textarea>
+              </div>
+
+              <!-- Box 2: Vegetable Wish / Request -->
+              <div class="feedback-box">
+                <label class="feedback-label" for="feedback-wish-input">2. Request Any Other Vegetable (Your Wish List)</label>
+                <textarea
+                  id="feedback-wish-input"
+                  rows="2"
+                  placeholder="Want us to add any vegetable? e.g. Drumstick (Munagakaya), Dondakaya, Sweet Corn, Mushrooms..."
+                ></textarea>
+              </div>
+
+              <div class="feedback-actions">
+                <button type="submit" class="btn btn-primary" id="submit-feedback-btn">Submit Review &amp; Wish</button>
+                <a href="#" target="_blank" rel="noopener" class="btn btn-outline-sm hidden" id="whatsapp-feedback-btn">Send on WhatsApp</a>
+              </div>
+              <div class="feedback-thanks hidden" id="feedback-thanks">
+                Thank you! Your review &amp; vegetable wish have been saved.
+              </div>
+            </form>
+
+            <div class="success-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="track-order-after-btn">📍 Track Order Live</button>
+              <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg" id="whatsapp-order-btn">
+                💬 Send Order on WhatsApp
+              </a>
+              <button type="button" class="btn btn-outline-lg" id="view-orders-after-btn">View My Orders</button>
+              <button type="button" class="btn btn-soft btn-lg" id="continue-shopping-btn">Continue Shopping</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4. My Orders Modal -->
+    <div class="modal-card modal-lg hidden" id="orders-modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <div>
+          <h3>My Orders</h3>
+          <p class="modal-sub" id="orders-modal-sub">Only your personal prepaid bookings</p>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body" id="orders-modal-body"></div>
+    </div>
+
+    <!-- 5. Admin Panel Modal -->
+    <div class="modal-card modal-xl hidden" id="admin-modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <div>
+          <h3>Manage Store — Admin Panel</h3>
+          <p class="modal-sub">Hide vegetables you don't sell, add new items, change prices &amp; track prepaid orders</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;">
+          <button type="button" class="btn btn-danger-sm hidden" id="admin-logout-btn">Log Out</button>
+          <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <!-- Admin Gate: Cloud Email/Password (Firebase) OR Local PIN (Offline Mode) -->
+        <div id="admin-pin-gate" class="pin-gate">
+          <div class="pin-icon">🔐</div>
+          <h4 id="admin-gate-title">Owner Login</h4>
+
+          <!-- Local Mode PIN Gate -->
+          <div id="admin-local-gate">
+            <p class="muted-text">Enter your Admin PIN from <code>config.js</code> (local mode — enable Firebase for real cloud security).</p>
+            <div class="pin-row">
+              <input type="password" id="admin-pin-input" maxlength="8" placeholder="Enter PIN" />
+              <button type="button" class="btn btn-primary" id="admin-pin-submit">Unlock</button>
+            </div>
+            <p class="pin-error hidden" id="admin-pin-error">Incorrect PIN. Check <code>adminPin</code> in <code>config.js</code>.</p>
+          </div>
+
+          <!-- Cloud Mode Email + Password Gate (Server-Verified by Firestore Rules) -->
+          <form id="admin-cloud-login-form" class="hidden" style="max-width:340px;margin:0 auto;display:flex;flex-direction:column;gap:10px;text-align:left;">
+            <p class="muted-text" style="text-align:center;margin:0;">Sign in with your verified Firebase Owner account.</p>
+            <div class="form-field">
+              <label for="admin-email-input">Owner Email</label>
+              <input type="email" id="admin-email-input" required placeholder="owner@example.com" autocomplete="username" />
+            </div>
+            <div class="form-field">
+              <label for="admin-password-input">Password</label>
+              <input type="password" id="admin-password-input" required placeholder="Your Firebase password" autocomplete="current-password" />
+            </div>
+            <p class="pin-error hidden" id="admin-cloud-error" style="margin:0;"></p>
+            <button type="submit" class="btn btn-primary btn-block" id="admin-cloud-submit">Sign In Securely</button>
+          </form>
+        </div>
+
+        <!-- Admin Content -->
+        <div id="admin-dashboard" class="hidden">
+          <div class="admin-stats" id="admin-stats"></div>
+
+          <div class="admin-tabs">
+            <button type="button" class="admin-tab active" data-admin-tab="catalog">🥬 Vegetables Catalog</button>
+            <button type="button" class="admin-tab" data-admin-tab="add">➕ Add New Vegetable</button>
+            <button type="button" class="admin-tab" data-admin-tab="offers">🎁 Offers</button>
+            <button type="button" class="admin-tab" data-admin-tab="orders">📦 Customer Orders</button>
+            <button type="button" class="admin-tab" data-admin-tab="feedback">💬 Reviews &amp; Wishes</button>
+            <button type="button" class="admin-tab" data-admin-tab="settings">⚙️ Store Info</button>
+          </div>
+
+          <!-- Tab: Catalog -->
+          <div id="admin-tab-catalog" class="admin-tab-pane">
+            <div class="admin-toolbar">
+              <input type="search" id="admin-search" placeholder="Search vegetable to hide / edit..." />
+              <div class="admin-toolbar-btns">
+                <button type="button" class="btn btn-primary hidden" style="padding:7px 12px;font-size:12.5px;" id="sync-catalog-cloud-btn">☁ Push All to Cloud</button>
+                <button type="button" class="btn btn-outline-sm" id="export-catalog-btn">⬇ Export vegetables.js</button>
+                <button type="button" class="btn btn-danger-sm" id="reset-catalog-btn">Reset Default</button>
+              </div>
+            </div>
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Vegetable</th>
+                    <th>Category</th>
+                    <th>Pack Sizes — Price (₹) &amp; MRP (₹)</th>
+                    <th>In Stock</th>
+                    <th>Visible</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="admin-catalog-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Tab: Add New -->
+          <div id="admin-tab-add" class="admin-tab-pane hidden">
+            <div class="gateway-notice" style="background:#EBF7EC;border-color:#BCE3C1;color:#086316;">
+              <strong>Owner Only:</strong> Only you (inside PIN-locked Admin) can add new vegetables. Customers cannot add or edit store items.
+            </div>
+            <form id="admin-add-form" class="admin-add-form">
+              <div class="form-grid">
+                <div class="form-field">
+                  <label>Vegetable Name *</label>
+                  <input type="text" id="new-veg-name" required placeholder="e.g. Organic Drumstick" />
+                </div>
+                <div class="form-field">
+                  <label>Local / Telugu / Common Name</label>
+                  <input type="text" id="new-veg-local" placeholder="e.g. Munagakaya / Sahjan" />
+                </div>
+                <div class="form-field">
+                  <label>Category *</label>
+                  <select id="new-veg-category">
+                    <option value="daily">Daily Veggies</option>
+                    <option value="leafy">Leafy Greens</option>
+                    <option value="roots">Roots &amp; Bulbs</option>
+                    <option value="exotic">Exotic &amp; Salad</option>
+                    <option value="combos">Value Combos</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label>Emoji Icon</label>
+                  <input type="text" id="new-veg-emoji" value="🥦" maxlength="4" />
+                </div>
+                <div class="form-field">
+                  <label>Pack Size *</label>
+                  <input type="text" id="new-veg-unit" required placeholder="e.g. 500 g or 1 bunch" />
+                </div>
+                <div class="form-field">
+                  <label>Selling Price (₹) *</label>
+                  <input type="number" id="new-veg-price" required min="1" placeholder="45" />
+                </div>
+                <div class="form-field">
+                  <label>MRP (₹) *</label>
+                  <input type="number" id="new-veg-mrp" required min="1" placeholder="60" />
+                </div>
+                <div class="form-field">
+                  <label>Farm Origin</label>
+                  <input type="text" id="new-veg-origin" placeholder="e.g. Tadikonda Organic Farm" />
+                </div>
+                <div class="form-field form-full">
+                  <label>Vegetable Photo (Optional — upload from phone or laptop)</label>
+                  <input type="file" id="new-veg-image" accept="image/*" />
+                </div>
+                <div class="form-field form-full">
+                  <label>Short Description</label>
+                  <input type="text" id="new-veg-desc" placeholder="Freshly harvested chemical-free organic vegetable." />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary btn-lg">Add Vegetable to Store (Owner Only)</button>
+            </form>
+          </div>
+
+          <!-- Tab: Offers (Owner Published) -->
+          <div id="admin-tab-offers" class="admin-tab-pane hidden">
+            <div class="gateway-notice" style="background:#EBF7EC;border-color:#BCE3C1;color:#086316;">
+              <strong>Publish Live Offers:</strong> Any offer set to <strong>Live</strong> shows immediately on the opening page. Add a photo to feature it inside the auto-sliding hero banner too!
+            </div>
+            <form id="admin-offer-form" class="admin-add-form" style="margin-bottom:16px;padding:14px;border:1px solid var(--border);border-radius:14px;background:#F9FCF9;">
+              <h4 style="margin:0 0 10px;">Create &amp; Publish New Offer</h4>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="offer-badge">Offer Badge *</label>
+                  <input type="text" id="offer-badge" required placeholder="e.g. WEEKEND OFFER" />
+                </div>
+                <div class="form-field">
+                  <label for="offer-title">Offer Title *</label>
+                  <input type="text" id="offer-title" required placeholder="e.g. Free Coriander on Orders ₹199+" />
+                </div>
+                <div class="form-field form-full">
+                  <label for="offer-desc">Offer Details *</label>
+                  <input type="text" id="offer-desc" required placeholder="e.g. Valid on morning 522329 prepaid deliveries today!" />
+                </div>
+                <div class="form-field">
+                  <label for="offer-coupon">Coupon Code (Optional)</label>
+                  <input type="text" id="offer-coupon" placeholder="e.g. FIRST50" style="text-transform:uppercase;" />
+                </div>
+                <div class="form-field">
+                  <label for="offer-theme">Card Color Theme</label>
+                  <select id="offer-theme">
+                    <option value="green">Fresh Green</option>
+                    <option value="amber">Sunshine Gold</option>
+                    <option value="blue">Sky Blue</option>
+                    <option value="coral">Festive Coral</option>
+                  </select>
+                </div>
+                <div class="form-field form-full">
+                  <label for="offer-image">Offer Banner Photo (Optional — shows in opening slideshow!)</label>
+                  <input type="file" id="offer-image" accept="image/*" />
+                </div>
+              </div>
+              <button type="submit" class="btn btn-primary">🎁 Publish Offer Live</button>
+            </form>
+            <div class="admin-toolbar">
+              <strong style="font-size:14px;">Published &amp; Saved Offers</strong>
+              <button type="button" class="btn btn-outline-sm" id="export-offers-btn">⬇ Copy Offers for config.js</button>
+            </div>
+            <div id="admin-offers-list"></div>
+          </div>
+
+          <!-- Tab: Orders -->
+          <div id="admin-tab-orders" class="admin-tab-pane hidden">
+            <div class="gateway-notice" style="background:#EBF7EC;border-color:#BCE3C1;color:#086316;margin-bottom:10px;font-size:12.5px;">
+              <strong>Admin View (All Customers):</strong> Orders shown here are separated from customer profiles. Each customer sees <strong>only their own orders</strong> inside their profile / My Orders.
+            </div>
+            <div class="admin-toolbar">
+              <strong style="font-size:14px;">All Prepaid Customer Orders</strong>
+              <div class="admin-toolbar-btns">
+                <button type="button" class="btn btn-primary" style="padding:7px 14px;font-size:13px;" id="export-orders-excel-btn">⬇ Export Excel (.csv)</button>
+                <button type="button" class="btn btn-danger-sm" id="clear-orders-btn">Clear All</button>
+              </div>
+            </div>
+            <div id="admin-orders-list"></div>
+          </div>
+
+          <!-- Tab: Reviews & Vegetable Wishes -->
+          <div id="admin-tab-feedback" class="admin-tab-pane hidden">
+            <div id="admin-feedback-list"></div>
+          </div>
+
+          <!-- Tab: Settings -->
+          <div id="admin-tab-settings" class="admin-tab-pane hidden">
+            <div id="admin-settings-card" class="settings-preview"></div>
+            <form id="admin-change-pin-form" class="settings-preview" style="margin-top:14px;">
+              <h4 style="margin:0 0 10px;">Change Admin Login PIN</h4>
+              <div class="form-grid" style="margin-bottom:10px;">
+                <div class="form-field">
+                  <label for="admin-old-pin">Current PIN *</label>
+                  <input type="password" id="admin-old-pin" required maxlength="8" placeholder="Current PIN" />
+                </div>
+                <div class="form-field">
+                  <label for="admin-new-pin">New PIN (4–8 digits/chars) *</label>
+                  <input type="password" id="admin-new-pin" required minlength="4" maxlength="8" placeholder="New PIN" />
+                </div>
+                <div class="form-field">
+                  <label for="admin-confirm-pin">Confirm New PIN *</label>
+                  <input type="password" id="admin-confirm-pin" required minlength="4" maxlength="8" placeholder="Re-enter new PIN" />
+                </div>
+              </div>
+              <p class="auth-error hidden" id="admin-pin-change-error" style="margin-bottom:10px;"></p>
+              <button type="submit" class="btn btn-primary">Update Admin PIN</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Customer Login / Sign Up Modal -->
+    <div class="modal-card modal-sm hidden" id="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-modal-title">
+      <div class="modal-head">
+        <div>
+          <h3 id="auth-modal-title">Welcome to Grow With Organic</h3>
+          <p class="modal-sub">Login or create an account for faster prepaid checkout</p>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="gateway-notice" id="auth-first-offer-banner" style="background:#EBF7EC;border-color:#BCE3C1;color:#086316;margin-bottom:12px;">
+          🎁 <strong>First Order Coupon:</strong> Use code <strong>FIRST50</strong> for <strong>₹50 OFF</strong> on ₹249+.
+        </div>
+        <div class="auth-tabs">
+          <button type="button" class="auth-tab active" data-auth-tab="login">Login</button>
+          <button type="button" class="auth-tab" data-auth-tab="signup">Sign Up</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="login-form" class="auth-form">
+          <div class="form-field">
+            <label for="login-phone">Mobile Number *</label>
+            <input type="tel" id="login-phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" />
+          </div>
+          <div class="form-field">
+            <label for="login-password">Password *</label>
+            <input type="password" id="login-password" required placeholder="Enter your password" />
+            <button type="button" class="text-link-btn" id="open-forgot-btn" style="align-self:flex-end;font-size:12px;">Forgot Password?</button>
+          </div>
+          <p class="auth-error hidden" id="login-error"></p>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Login</button>
+          <div class="auth-divider"><span>OR</span></div>
+          <button type="button" class="btn btn-soft btn-block" id="demo-otp-btn">⚡ Quick Login with Demo OTP</button>
+          <div class="otp-box hidden" id="otp-verify-box">
+            <div class="otp-hint" id="otp-hint-text"></div>
+            <div class="otp-row">
+              <input type="text" id="otp-input" maxlength="4" placeholder="4-digit OTP" />
+              <button type="button" class="btn btn-primary" id="verify-otp-btn">Verify</button>
+            </div>
+          </div>
+          <p class="auth-footnote" id="forgot-password-note">Forgot password? Message us on WhatsApp (<strong>7396413186</strong>), or continue shopping as guest — login is optional!</p>
+          <p class="auth-footnote" id="auth-local-note">Accounts are saved on this device.</p>
+        </form>
+
+        <!-- SIGN UP FORM -->
+        <form id="signup-form" class="auth-form hidden">
+          <div class="form-field">
+            <label for="signup-name">Full Name *</label>
+            <input type="text" id="signup-name" required placeholder="e.g. Ananya Reddy" />
+          </div>
+          <div class="form-field">
+            <label for="signup-phone">Mobile Number *</label>
+            <input type="tel" id="signup-phone" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number" />
+          </div>
+          <div class="form-field">
+            <label for="signup-email">Email (Optional)</label>
+            <input type="email" id="signup-email" placeholder="you@example.com" />
+          </div>
+          <div class="form-field">
+            <label for="signup-password">Create Password *</label>
+            <input type="password" id="signup-password" required minlength="4" placeholder="Minimum 4 characters" />
+          </div>
+          <p class="auth-error hidden" id="signup-error"></p>
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Create Account</button>
+        </form>
+
+        <!-- FORGOT / RESET PASSWORD FORM -->
+        <form id="forgot-form" class="auth-form hidden">
+          <div style="display:flex;align-items:center;justify-content:space-between;">
+            <strong style="font-size:14px;">Reset Password</strong>
+            <button type="button" class="text-link-btn" id="back-to-login-btn" style="font-size:12px;">← Back to Login</button>
+          </div>
+          <div class="form-field">
+            <label for="forgot-phone">Your Registered Mobile Number *</label>
+            <input type="tel" id="forgot-phone" required pattern="[0-9]{10}" maxlength="10" placeholder="Enter your 10-digit mobile number" />
+            <small class="muted-text" id="forgot-target-preview" style="margin:2px 0 0;font-size:11.5px;">The 6-digit code will go to <strong>your own WhatsApp number</strong> — not the store owner.</small>
+          </div>
+          <div id="forgot-demo-section" style="display:flex;flex-direction:column;gap:10px;">
+            <button type="button" class="btn btn-whatsapp btn-block" id="forgot-send-code-btn">📲 Send 6-Digit Code Directly to My Number</button>
+            <div id="forgot-code-fields" class="hidden" style="display:flex;flex-direction:column;gap:10px;">
+              <div class="otp-box">
+                <div class="otp-hint" id="forgot-code-hint"></div>
+                <input type="text" id="forgot-code-input" maxlength="6" inputmode="numeric" pattern="[0-9]{6}" autocomplete="one-time-code" placeholder="Enter 6-digit code" style="width:100%;border:1.5px solid var(--green-border);border-radius:9px;padding:8px;text-align:center;font-weight:800;letter-spacing:0.25em;font-size:16px;" />
+              </div>
+              <div class="form-field">
+                <label for="forgot-new-pass">New Password *</label>
+                <input type="password" id="forgot-new-pass" minlength="4" placeholder="Minimum 4 characters" />
+              </div>
+              <div class="form-field">
+                <label for="forgot-confirm-pass">Confirm New Password *</label>
+                <input type="password" id="forgot-confirm-pass" minlength="4" placeholder="Re-enter new password" />
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Verify Code &amp; Reset Password</button>
+            </div>
+          </div>
+          <p class="auth-error hidden" id="forgot-error"></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- 7. Myntra-Style Customer Profile Hub Modal -->
+    <div class="modal-card modal-md hidden" id="account-modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <div>
+          <h3 id="account-modal-title">My Profile</h3>
+          <p class="modal-sub" id="account-modal-sub">Orders, returns, help center &amp; account settings</p>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body">
+        <!-- HOME VIEW (Myntra-style Hub) -->
+        <div id="profile-home-view">
+          <div class="account-profile-card myntra-profile-hero">
+            <div class="account-avatar" id="account-avatar">U</div>
+            <div style="flex:1;min-width:0;">
+              <strong id="account-name">Customer</strong>
+              <div class="account-meta" id="account-phone"></div>
+              <div class="account-meta" id="account-email"></div>
+            </div>
+            <button type="button" class="btn btn-outline-sm" data-profile-view="edit">Edit</button>
+          </div>
+
+          <!-- 2x2 Quick Action Tiles (Myntra style) -->
+          <div class="myntra-tile-grid">
+            <button type="button" class="myntra-tile" id="account-orders-btn">
+              <span class="tile-icon">📦</span>
+              <strong>Orders</strong>
+              <small id="profile-orders-sub">Check your bookings</small>
+            </button>
+            <button type="button" class="myntra-tile" data-profile-view="returns">
+              <span class="tile-icon">↩️</span>
+              <strong>Returns &amp; Refunds</strong>
+              <small>2-hr freshness promise</small>
+            </button>
+            <button type="button" class="myntra-tile" data-profile-view="help">
+              <span class="tile-icon">🎧</span>
+              <strong>Help Center</strong>
+              <small>FAQs &amp; WhatsApp support</small>
+            </button>
+            <button type="button" class="myntra-tile" data-profile-view="coupons">
+              <span class="tile-icon">🎟️</span>
+              <strong>Coupons</strong>
+              <small>View available offers</small>
+            </button>
+          </div>
+
+          <!-- Clean Chevron Menu Rows (Myntra style) -->
+          <div class="myntra-menu-list">
+            <button type="button" class="myntra-menu-row" data-profile-view="address">
+              <span class="menu-left"><span>📍</span> Saved Delivery Address</span>
+              <span class="menu-chevron">›</span>
+            </button>
+            <button type="button" class="myntra-menu-row" data-profile-view="password">
+              <span class="menu-left"><span>🔑</span> Change Login Password</span>
+              <span class="menu-chevron">›</span>
+            </button>
+            <button type="button" class="myntra-menu-row" data-profile-view="about">
+              <span class="menu-left"><span>🌿</span> About Grow With Organic</span>
+              <span class="menu-chevron">›</span>
+            </button>
+          </div>
+
+          <div class="account-actions">
+            <button type="button" class="btn btn-logout btn-block" id="logout-btn">🚪 LOG OUT</button>
+          </div>
+        </div>
+
+        <!-- SUBVIEW: MY ORDERS (Strictly THIS customer's orders only) -->
+        <div id="profile-view-orders" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <div id="profile-orders-list" style="margin-top:10px;"></div>
+        </div>
+
+        <!-- SUBVIEW: EDIT PROFILE -->
+        <div id="profile-view-edit" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <form id="edit-profile-form" class="auth-form" style="margin-top:10px;">
+            <div class="form-field">
+              <label for="ep-name">Full Name *</label>
+              <input type="text" id="ep-name" required placeholder="Your full name" />
+            </div>
+            <div class="form-field">
+              <label for="ep-email">Email (Optional)</label>
+              <input type="email" id="ep-email" placeholder="you@example.com" />
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Save Profile Changes</button>
+          </form>
+        </div>
+
+        <!-- SUBVIEW: SAVED ADDRESS -->
+        <div id="profile-view-address" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <form id="account-address-form" class="auth-form" style="margin-top:10px;">
+            <div class="form-field">
+              <label for="account-saved-address">522329 Delivery Address (auto-fills checkout)</label>
+              <textarea id="account-saved-address" rows="3" placeholder="House No., Street & Landmark, Pittalavanipalem (522329)"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Save Address</button>
+          </form>
+        </div>
+
+        <!-- SUBVIEW: CHANGE PASSWORD -->
+        <div id="profile-view-password" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <form id="change-password-form" class="auth-form" style="margin-top:10px;">
+            <div class="form-field" id="current-password-wrap">
+              <label for="cp-current">Current Password</label>
+              <input type="password" id="cp-current" placeholder="Enter current password" />
+            </div>
+            <div class="form-field">
+              <label for="cp-new">New Password *</label>
+              <input type="password" id="cp-new" required minlength="4" placeholder="Minimum 4 characters" />
+            </div>
+            <div class="form-field">
+              <label for="cp-confirm">Confirm New Password *</label>
+              <input type="password" id="cp-confirm" required minlength="4" placeholder="Re-enter new password" />
+            </div>
+            <p class="auth-error hidden" id="cp-error"></p>
+            <button type="submit" class="btn btn-primary btn-block">Update Password</button>
+          </form>
+        </div>
+
+        <!-- SUBVIEW: RETURNS & REFUNDS -->
+        <div id="profile-view-returns" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <div class="policy-card">
+            <h4>🌿 Freshness &amp; Return Promise</h4>
+            <p>Because fresh organic vegetables are perishable, if any item arrives <strong>damaged, spoiled, or missing</strong>, request a <strong>free replacement or instant UPI refund within 2 hours of delivery</strong>.</p>
+          </div>
+          <form id="return-request-form" class="auth-form" style="margin-top:12px;">
+            <div class="form-field">
+              <label for="ret-order-id">Order ID *</label>
+              <input type="text" id="ret-order-id" required placeholder="e.g. GWO-2026-1234" />
+            </div>
+            <div class="form-field">
+              <label for="ret-reason">Issue / Reason *</label>
+              <select id="ret-reason" required>
+                <option value="Damaged / Spoiled vegetable">Damaged / Spoiled vegetable</option>
+                <option value="Missing item from bag">Missing item from bag</option>
+                <option value="Wrong item / weight received">Wrong item / weight received</option>
+                <option value="Prepaid order cancellation (before dispatch)">Prepaid order cancellation (before dispatch)</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="ret-details">Items &amp; Details *</label>
+              <textarea id="ret-details" rows="2" required placeholder="Which vegetable had an issue? Mention quantity."></textarea>
+            </div>
+            <button type="submit" class="btn btn-whatsapp btn-block">💬 Submit Return / Refund on WhatsApp</button>
+          </form>
+        </div>
+
+        <!-- SUBVIEW: COUPONS -->
+        <div id="profile-view-coupons" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <div id="profile-coupons-list" class="profile-coupons-list" style="margin-top:10px;"></div>
+        </div>
+
+        <!-- SUBVIEW: HELP CENTER -->
+        <div id="profile-view-help" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <div class="faq-list" style="margin-top:10px;">
+            <details class="faq-item" open>
+              <summary>Why is Cash on Delivery (COD) not available?</summary>
+              <p>Prepaid UPI orders help us harvest and buy the exact fresh quantity needed each morning — keeping waste low and prices fair for families in 522329.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Which areas do you deliver to?</summary>
+              <p>We deliver exclusively inside <strong>PIN 522329</strong> (Pittalavanipalem, Khajipalem, Manthenavaripalem, Peddapalle &amp; Siripudi).</p>
+            </details>
+            <details class="faq-item">
+              <summary>How do I confirm my prepaid UPI payment?</summary>
+              <p>After paying via GPay, PhonePe, or Paytm, paste your 12-digit UTR / Ref ID in checkout and tap <strong>Send Order on WhatsApp</strong>. We confirm once it reflects in our bank app.</p>
+            </details>
+            <details class="faq-item">
+              <summary>Can I request a new vegetable not listed?</summary>
+              <p>Yes! After checkout, enter it in the <strong>Vegetable Wish List</strong> box or message us on WhatsApp.</p>
+            </details>
+          </div>
+          <div class="help-contact-grid">
+            <a href="#" target="_blank" rel="noopener" class="btn btn-whatsapp" id="help-whatsapp-btn">💬 WhatsApp: 7396413186</a>
+            <a href="mailto:sivakumarmeka7@gmail.com" class="btn btn-outline-sm" id="help-email-btn">✉️ Email Support</a>
+          </div>
+        </div>
+
+        <!-- SUBVIEW: ABOUT GROW WITH ORGANIC -->
+        <div id="profile-view-about" class="profile-subview hidden">
+          <button type="button" class="text-link-btn back-profile-btn" data-profile-view="home">← Back to Profile</button>
+          <div class="about-card">
+            <div class="about-hero">
+              <img src="assets/splash-logo-v2.jpg" alt="Grow With Organic Logo" class="about-logo-img" />
+              <h4>Grow With Organic</h4>
+              <p class="muted-text" style="margin:0;">Student-led organic vegetables initiative • 522329</p>
+            </div>
+            <p>We bring <strong>55+ fresh, chemical-free vegetables and Andhra leafy greens</strong> directly from trusted local farms straight to homes across <strong>PIN 522329</strong> (Pittalavanipalem, Khajipalem, Manthenavaripalem, Peddapalle &amp; Siripudi).</p>
+            <ul class="about-list">
+              <li>✅ 100% farm-direct &amp; pesticide-free focus</li>
+              <li>⏱️ Same-day / morning harvest slots</li>
+              <li>🔒 Transparent prepaid UPI — zero hidden fees</li>
+              <li>↩️ 2-hour freshness replacement / refund promise</li>
+            </ul>
+            <div class="about-contact-meta" id="about-contact-meta"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- 8. Policy / Info Modal (for Blinkit-style Footer links) -->
+    <div class="modal-card modal-md hidden" id="info-policy-modal" role="dialog" aria-modal="true">
+      <div class="modal-head">
+        <div>
+          <h3 id="ipm-title">Information</h3>
+          <p class="modal-sub" id="ipm-sub">Grow With Organic · PIN 522329</p>
+        </div>
+        <button type="button" class="icon-close-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body" id="ipm-body" style="font-size:14px;line-height:1.65;color:var(--ink-2);"></div>
+    </div>
+
+    <!-- 9. Blinkit-Style Live Order & Rider Tracking Modal (Free Leaflet + OpenStreetMap + Firestore) -->
+    <div class="modal-card modal-lg hidden" id="track-modal" role="dialog" aria-modal="true" aria-labelledby="track-modal-title">
+      <div class="modal-head">
+        <div>
+          <h3 id="track-modal-title">Live Order Tracking</h3>
+          <p class="modal-sub" id="track-modal-sub">Real-time status &amp; delivery updates</p>
+        </div>
+        <button type="button" class="icon-close-btn" id="close-track-modal-btn" data-close-modal>✕</button>
+      </div>
+      <div class="modal-body" id="track-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ========== TOAST NOTIFICATION ========== -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Free Leaflet.js Map Library (OpenStreetMap — ₹0, no API key required!) -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+
+  <!-- Firebase SDK (compat CDN — zero build step, free Spark plan!) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage-compat.js"></script>
+
+  <!-- Load config, starter catalog, Firebase backend sync, and main app -->
+  <script src="config.js"></script>
+  <script src="vegetables.js"></script>
+  <script src="firebase-sync.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

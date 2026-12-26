@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Replace YOUR-SITE-URL with your live HTTPS domain after deploying (e.g. https://grow-with-organic-522329.web.app)
+Sitemap: https://YOUR-SITE-URL/sitemap.xml
