@@ -1,5 +1,5 @@
 /* Grow With Organic — Service Worker (App Shell Caching for Fast PWA Launch) */
-const CACHE_NAME = "gwo-app-shell-v8";
+const CACHE_NAME = "gwo-app-shell-v9";
 const APP_SHELL = [
   "./",
   "./index.html",

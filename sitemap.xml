@@ -1,8 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Replace YOUR-SITE-URL with your live HTTPS domain after deploying -->
   <url>
-    <loc>https://YOUR-SITE-URL/</loc>
+    <loc>https://vu241fa04284-hub.github.io/grow-with-organic/</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
