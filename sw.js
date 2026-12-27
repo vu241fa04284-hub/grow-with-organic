@@ -1,5 +1,5 @@
 /* Grow With Organic — Service Worker (App Shell Caching for Fast PWA Launch) */
-const CACHE_NAME = "gwo-app-shell-v9";
+const CACHE_NAME = "gwo-app-shell-v10";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -9,6 +9,9 @@ const APP_SHELL = [
   "./firebase-sync.js",
   "./app.js",
   "./manifest.json",
+  "./assets/icon-96.png",
+  "./assets/icon-192.png",
+  "./assets/icon-512.png",
   "./assets/splash-logo-v2.jpg",
   "./assets/yam.jpg"
 ];
